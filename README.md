@@ -14,14 +14,6 @@ I'm a passionate Full Stack Developer who loves building seamless web applicatio
 
 ---
 
-### 📊 GitHub Stats
-
-![Rishitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rishitha1512&show_icons=true&theme=tokyonight&hide=contribs,prs)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rishitha1512&layout=compact&theme=tokyonight)
-
----
-
 ### 🔗 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rishitha-katragadda-7b1343353/)  
